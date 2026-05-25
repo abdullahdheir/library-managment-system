@@ -1,0 +1,23 @@
+# Vendor directory
+/vendor
+
+# IDE files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files
+data/report.txt
+
+# Composer
+composer.lock
+
+# Logs
+*.log
