@@ -160,7 +160,7 @@ $total = LibraryHelper::totalValue($books);
 ## Author
 
 **Abdullah Dheir**
-- Email: tareqm577@gmail.com
+- Email: abdullah.dheir@gmail.com
 
 ## License
 
