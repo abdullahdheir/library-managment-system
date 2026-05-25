@@ -1,0 +1,17 @@
+{
+    "name": "abdullahdheir/library-managment-system",
+    "description": "A practical 1-hour exercise covering OOP, traits, namespaces,autoloading, arrays, strings, and file I/O — no database required.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abdullah Dheir",
+            "email": "tareqm577@gmail.com"
+        }
+    ],
+    "require": {}
+}
