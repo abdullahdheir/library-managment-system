@@ -48,7 +48,7 @@ This project is a 1-hour exercise that showcases modern PHP development practice
 
 ## Requirements
 
-- PHP 8.1 or higher
+- PHP 8.4 or higher
 - Composer
 
 ## Installation
